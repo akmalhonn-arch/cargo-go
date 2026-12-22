@@ -1,9 +1,0 @@
-{ "expo": {
-  "name": "Cargo", "slug": "cargo-namangan", "version": "0.1.0", "scheme": "cargo", "orientation": "portrait", "userInterfaceStyle": "light",
-  "plugins": ["expo-router", "expo-secure-store",
-    ["expo-location", { "locationWhenInUsePermission": "Cargo sizning joylashuvingizni xaritada ko‘rsatish va yaqin buyurtmalarni topish uchun ishlatadi." }]],
-  "ios": { "bundleIdentifier": "uz.example.cargo", "supportsTablet": false, "infoPlist": { "ITSAppUsesNonExemptEncryption": false } },
-  "android": { "package": "uz.example.cargo", "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"],
-    "config": { "googleMaps": { "apiKey": "REPLACE_WITH_GOOGLE_MAPS_ANDROID_KEY" } } },
-  "extra": { "eas": { "projectId": "REPLACE_AFTER_eas_init" } }
-} }
